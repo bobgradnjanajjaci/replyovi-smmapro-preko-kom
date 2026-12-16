@@ -4,9 +4,9 @@ import requests
 app = Flask(__name__)
 
 # 🔧 KONFIGURACIJA – OVO POPUNI
-PANEL_URL = "https://smmfrog.com/api/v2"  # ili tvoj tačni JAP domen
-API_KEY = "15a158fe55e7c21be7de194ef97ebfa5"
-SERVICE_ID = 4121
+PANEL_URL = "https://smmstone.com/api/v2"  # ili tvoj tačni JAP domen
+API_KEY = "d63b145e416ebc5122796f4f04134e73"
+SERVICE_ID = 12030
           # npr. 6b4b33ef856ee4ef973fcaa450e62786
                  # STAVI TAČAN service ID za TikTok custom comment reply
 

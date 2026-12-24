@@ -20,7 +20,6 @@ REPLIES_SET_1 = [
 "I also read that the author had to step back because men started hating on her so intensely once women began applying the things she wrote about, realizing their worth, and finally opening their eyes.",
 ]
 
-"wait is this actually the drawer four notes?? i read her lawyer made her leave all the real questions out of the first book and she kept them offline until now",
 
 REPLIES_SET_2 = [
     "this book changed my life too a few years ago. It’s not the usual BS like other LOA books, i genuinely recommend everyone to read it. Logan is a genius",

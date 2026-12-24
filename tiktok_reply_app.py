@@ -14,14 +14,13 @@ SERVICE_ID = 19084
 
 REPLIES_SET_1 = [
 "the trend is actually real for once. i’m so glad girls are finally waking up to this one",
-"wait is this actually the drawer four notes?? i read her lawyer made her leave all the real questions out of the first book and she kept them offline until now",
-"no because i asked question 3 from page 187 last night and that 3 second pause told me everything i needed to know. this book is actually crazy",
-"i opened this expecting light reading and ended up staying up until 3am taking notes. page 2 alone explains why nobody talks about this stuff",
-"I also read that the author had to step back because men started hating on her so intensely once women began applying the things she wrote about, realizing their worth, and finally opening their eyes.",
 "It helped me process so much that I was just pushing aside",
+"no because i asked question 3 from page 187 last night and that 3 second pause told me everything i needed to know. this book is actually crazy",
+"wait is this actually the drawer four notes?? i read her lawyer made her leave all the real questions out of the first book and she kept them offline until now",
 "read this last month and I’m still thinking about it",
 ]
 
+"wait is this actually the drawer four notes?? i read her lawyer made her leave all the real questions out of the first book and she kept them offline until now",
 
 REPLIES_SET_2 = [
     "this book changed my life too a few years ago. It’s not the usual BS like other LOA books, i genuinely recommend everyone to read it. Logan is a genius",

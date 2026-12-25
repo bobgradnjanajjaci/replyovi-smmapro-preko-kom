@@ -4,7 +4,7 @@ import requests
 app = Flask(__name__)
 
 # 🔧 KONFIGURACIJA – OVO POPUNI
-PANEL_URL = "https://smmfollows.com/api/v2"  # ili tvoj tačni JAP domen
+PANEL_URL = "https://smmfollows.com/api/v2"  # ili tvoj tačni JAP dome
 API_KEY = "ce3b1611b58860a099ea6981f21fb5f2"
 SERVICE_ID = 19084
           # npr. 6b4b33ef856ee4ef973fcaa450e62786
